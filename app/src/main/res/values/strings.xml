@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">faceCard</string>
+    <string name="button_main_activity">REALIZAR RECONHECIMENTO FACIAL PARA TRANSAÇÃO</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="macuco_auth">https://www.macucotechapi.com/api/UserRecords/autenticar</string>
+    <string name="macucp_api_user">administrador</string>
+    <string name="macuco_api_password">ewV4SG%aKLRXzh</string>
+    <string name="macuco_api_key">MinhaChaveMuitoSegura1234567890Segura</string>
+    <string name="macuco_match">https://www.macucotechapi.com/api/UserRecords/match</string>
+    <string name="pref_key">macuco_prefs</string>
+    <string name="pref_api_token">pref_api_token</string>
+    <string name="dialog_error_title">Ouve um problema!</string>
+</resources>
